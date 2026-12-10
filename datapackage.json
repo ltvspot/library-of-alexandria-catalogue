@@ -1,0 +1,76 @@
+{
+  "name": "library-of-alexandria-catalogue",
+  "title": "Library of Alexandria Catalogue: Classics in Modern Translation",
+  "description": "Open catalogue of the Library of Alexandria (https://libraryofalexandria.com), a digital library of 200,000+ editions of world classics in clear modern translation across 25 languages.\n\nThis release (8 Dec 2026) lists the 3,739 editions whose pages are live today, with: id, title, author, language, read_free_url (read online from the title page to the end of chapter 1), free_pdf_epub_url (1,173 records) and subject_library_url (themed libraries such as Scriptures Beyond the Bible, Mythology and the Nag Hammadi Library). The file grows as more pages go live.\n\nUses: reading lists, course packs, library discovery layers, OPDS/catalogue integration, research on translation coverage of the classics.\n\nLicense: CC BY 4.0. Please credit \"The Library of Alexandria\" and link https://libraryofalexandria.com.",
+  "homepage": "https://libraryofalexandria.com",
+  "version": "2026-12-08",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "The Library of Alexandria",
+      "path": "https://libraryofalexandria.com",
+      "role": "author"
+    }
+  ],
+  "keywords": [
+    "classics",
+    "literature",
+    "books",
+    "translation",
+    "mythology",
+    "religion",
+    "scripture",
+    "apocrypha",
+    "gnosticism",
+    "library",
+    "catalogue",
+    "open data",
+    "multilingual"
+  ],
+  "resources": [
+    {
+      "name": "catalogue",
+      "path": "loa-catalogue-live-20261208.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "author",
+            "type": "string"
+          },
+          {
+            "name": "language",
+            "type": "string"
+          },
+          {
+            "name": "read_free_url",
+            "type": "string"
+          },
+          {
+            "name": "free_pdf_epub_url",
+            "type": "string"
+          },
+          {
+            "name": "subject_library_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
