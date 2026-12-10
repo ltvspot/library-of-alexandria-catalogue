@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 title: "Library of Alexandria Catalogue: Classics in Modern Translation"
+doi: "10.5281/zenodo.25072894"
 type: dataset
 authors:
   - name: "The Library of Alexandria"
