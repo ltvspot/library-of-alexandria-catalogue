@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Library of Alexandria Catalogue: live editions (December 2026)"
+type: dataset
+authors:
+  - name: "The Library of Alexandria"
+    website: "https://libraryofalexandria.com"
+version: "2026-12-08"
+date-released: "2026-12-08"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.24979992"
+url: "https://libraryofalexandria.com/pages/for-librarians"
+repository: "https://huggingface.co/datasets/loa-press/library-of-alexandria-catalogue"
+keywords:
+  - classics
+  - library catalogue
+  - metadata
+  - open data
+  - multilingual
+  - books
