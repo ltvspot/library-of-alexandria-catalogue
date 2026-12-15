@@ -1,0 +1,225 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Library of Alexandria — Wikidata & Open Library Linked Entity Map",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Library of Alexandria",
+    "url": "https://libraryofalexandria.com"
+  },
+  "dateModified": "2026-12-15",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Biblical canon",
+      "url": "https://libraryofalexandria.com/pages/bible-canon-comparison",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q51623"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Orthodox Tewahedo biblical canon",
+      "url": "https://libraryofalexandria.com/pages/88-books-ethiopian-bible",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q7104501"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Ethiopian Orthodox Tewahedo Church",
+      "url": "https://libraryofalexandria.com/pages/ethiopian-bible",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q179829"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Book of Enoch",
+      "url": "https://libraryofalexandria.com/pages/book-of-enoch",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q220890"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Book of Jubilees",
+      "url": "https://libraryofalexandria.com/pages/book-of-jubilees",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q843946"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Dead Sea Scrolls",
+      "url": "https://libraryofalexandria.com/pages/dead-sea-scrolls-list",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q145780"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Nag Hammadi library",
+      "url": "https://libraryofalexandria.com/pages/nag-hammadi-library",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q222999"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Biblical apocrypha",
+      "url": "https://libraryofalexandria.com/pages/scriptures-beyond-the-bible",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q170207"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Greek mythology",
+      "url": "https://libraryofalexandria.com/pages/greek-gods-family-tree",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q34726"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Twelve Olympians",
+      "url": "https://libraryofalexandria.com/pages/greek-gods-family-tree",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q101609"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Norse mythology",
+      "url": "https://libraryofalexandria.com/pages/norse-myths-in-order",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q128285"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Egyptian mythology",
+      "url": "https://libraryofalexandria.com/pages/egyptian-myths-in-order",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q205740"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Celtic mythology",
+      "url": "https://libraryofalexandria.com/pages/celtic-myths-in-order",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1106575"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hindu mythology",
+      "url": "https://libraryofalexandria.com/pages/hindu-myths-in-order",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q878062"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Art of War",
+      "url": "https://libraryofalexandria.com/products/the-art-of-war",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q8251",
+        "https://openlibrary.org/works/OL244537W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Tale of Two Cities",
+      "url": "https://libraryofalexandria.com/products/a-tale-of-two-cities",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q31395851",
+        "https://openlibrary.org/works/OL8193465W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Doll's House",
+      "url": "https://libraryofalexandria.com/products/a-doll-s-house-a-play",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q669694",
+        "https://openlibrary.org/works/OL16249343W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Areopagitica",
+      "url": "https://libraryofalexandria.com/products/areopagitica",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q642635",
+        "https://openlibrary.org/works/OL810614W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Beowulf",
+      "url": "https://libraryofalexandria.com/products/beowulf-an-anglo-saxon-epic-poem",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q48328",
+        "https://openlibrary.org/works/OL16093616W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Anna Karenina",
+      "url": "https://libraryofalexandria.com/products/anna-karenina",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q147787",
+        "https://openlibrary.org/works/OL267096W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Brothers Karamazov",
+      "url": "https://libraryofalexandria.com/products/the-brothers-karamazov",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q183157",
+        "https://openlibrary.org/works/OL10432709W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Vindication of the Rights of Woman",
+      "url": "https://libraryofalexandria.com/products/a-vindication-of-the-rights-of-woman",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q300646",
+        "https://openlibrary.org/works/OL34685917W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Argonautica",
+      "url": "https://libraryofalexandria.com/products/the-argonautica",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q739529",
+        "https://openlibrary.org/works/OL8303207W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Wuthering Heights",
+      "url": "https://libraryofalexandria.com/pages/wuthering-heights-summary",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q202975",
+        "https://openlibrary.org/works/OL21177W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Crime and Punishment",
+      "url": "https://libraryofalexandria.com/pages/how-to-read-dostoevsky",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q165318",
+        "https://openlibrary.org/works/OL166894W"
+      ]
+    }
+  ]
+}

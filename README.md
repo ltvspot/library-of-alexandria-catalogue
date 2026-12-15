@@ -37,8 +37,8 @@ The Library of Alexandria (2026). Library of Alexandria Catalogue: Classics in M
 - For librarians: https://libraryofalexandria.com/pages/for-librarians
 
 ## Live feeds
-- OPDS catalogue feed (start here in any OPDS reader): https://read.libraryofalexandria.com/opds
-- OPDS, English: https://read.libraryofalexandria.com/opds/en
+- OPDS catalogue feed (start here in any OPDS reader): https://opds.libraryofalexandria.com/opds/root.xml
+- OPDS, English: https://opds.libraryofalexandria.com/opds/root.xml/en
 - MCP server (read-only; tools `list_free_shelf` and `read_free_chapter`, no account needed): https://mcp.libraryofalexandria.com/mcp
 
 ## Related open datasets
@@ -61,7 +61,7 @@ Machine-readable entry points (all public, no key):
 - [`/llms.txt`](https://libraryofalexandria.com/llms.txt) and [`/llms-full.txt`](https://libraryofalexandria.com/llms-full.txt): site summary and facts for language models
 - [`/agents.md`](https://libraryofalexandria.com/agents.md): instructions for AI agents
 - Remote MCP server (Streamable HTTP, 26 tools, free-shelf tools need no sign-in): `https://mcp.libraryofalexandria.com/mcp` · repo: [ltvspot/library-of-alexandria-mcp](https://github.com/ltvspot/library-of-alexandria-mcp)
-- OPDS 1.2 catalogue: [read.libraryofalexandria.com/opds](https://read.libraryofalexandria.com/opds)
+- OPDS 1.2 catalogue: [read.libraryofalexandria.com/opds](https://opds.libraryofalexandria.com/opds/root.xml)
 - Per-language `llms.txt` (Edge): [Arabic](https://read.libraryofalexandria.com/ar/llms.txt) · [Catalan](https://read.libraryofalexandria.com/ca/llms.txt) · [Hindi](https://read.libraryofalexandria.com/hi/llms.txt) · [Indonesian](https://read.libraryofalexandria.com/id/llms.txt) · [Chinese (zh-CN)](https://read.libraryofalexandria.com/zh-CN/llms.txt)
 
 Reference hubs (also localized):
