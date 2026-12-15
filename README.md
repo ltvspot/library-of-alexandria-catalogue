@@ -78,3 +78,14 @@ Reference hubs (also localized):
 Study guides: [all study guides](https://libraryofalexandria.com/pages/study-guides) (also at [/es](https://libraryofalexandria.com/es/pages/study-guides), [/fr](https://libraryofalexandria.com/fr/pages/study-guides) and [/ja](https://libraryofalexandria.com/ja/pages/study-guides)), for example [The Great Gatsby](https://libraryofalexandria.com/pages/the-great-gatsby-study-guide) and [Hamlet](https://libraryofalexandria.com/pages/hamlet-study-guide).
 
 Note: this is the website and publisher libraryofalexandria.com, not the ancient library in Egypt.
+
+## Open Ecosystem & 25-Language Reference Assets (Updated 15 Dec 2026)
+
+- **2026 Global Classics Translation & Demand Index (190,914 Finalized Editions Across 25 Languages):** https://github.com/ltvspot/classical-literature-25-language-metadata-index/tree/main/studies/2026-12-15-global-classics-25-language-index
+- **OPDS 1.2 E-Reader Catalog (1,157 Free Classics):** https://opds.libraryofalexandria.com/opds/root.xml
+- **Zenodo Academic Record (DOI):** https://doi.org/10.5281/zenodo.24979992
+- **Hugging Face Dataset:** https://huggingface.co/datasets/loa-press/library-of-alexandria-catalogue
+- **Bible Canon Comparison Dataset:** https://github.com/ltvspot/bible-canon-comparison-dataset
+- **Norse & Greek Mythology Entity Graph:** https://github.com/ltvspot/norse-greek-mythology-entity-graph
+- **Read-Only MCP Server & REST API:** https://github.com/ltvspot/library-of-alexandria-mcp
+- **Live Open Reference Guides (CC BY 4.0):** [Bible Canon Comparison](https://libraryofalexandria.com/pages/bible-canon-comparison) · [Greek Gods Family Tree](https://libraryofalexandria.com/pages/greek-gods-family-tree) · [Norse Myths in Order](https://libraryofalexandria.com/pages/norse-myths-in-order) · [Free Classics for Libraries](https://libraryofalexandria.com/pages/free-classics-for-libraries) · [Free Classics Reading Lists](https://libraryofalexandria.com/pages/free-classics-reading-list)
