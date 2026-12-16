@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
-  "name": "Library of Alexandria — 245-Work Wikidata & Open Library Linked Entity Map",
+  "name": "Library of Alexandria — 253-Work Wikidata & Open Library Linked Entity Map",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": {
     "@type": "Organization",
@@ -2199,6 +2199,78 @@
       "sameAs": [
         "https://www.wikidata.org/entity/Q851988",
         "https://openlibrary.org/works/OL7999329W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Son at the Front",
+      "url": "https://libraryofalexandria.com/products/a-son-at-the-front",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q30896266",
+        "https://openlibrary.org/works/OL98550W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Study in Scarlet",
+      "url": "https://libraryofalexandria.com/products/a-study-in-scarlet",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q223131",
+        "https://openlibrary.org/works/OL262496W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Thin Ghost and Others",
+      "url": "https://libraryofalexandria.com/products/a-thin-ghost-and-others",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4660062",
+        "https://openlibrary.org/works/OL707922W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Abbé Mouret's Transgression",
+      "url": "https://libraryofalexandria.com/products/abbe-mourets-transgression",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2610567",
+        "https://openlibrary.org/works/OL118937W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Adventures of Huckleberry Finn",
+      "url": "https://libraryofalexandria.com/products/adventures-of-huckleberry-finn",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q215410",
+        "https://openlibrary.org/works/OL53908W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "All Things Considered",
+      "url": "https://libraryofalexandria.com/products/all-things-considered",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q30109470",
+        "https://openlibrary.org/works/OL7969413W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Anticipations",
+      "url": "https://libraryofalexandria.com/products/anticipations",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q16152606",
+        "https://openlibrary.org/works/OL52202W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Antony and Cleopatra",
+      "url": "https://libraryofalexandria.com/products/antony-and-cleopatra",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q606830",
+        "https://openlibrary.org/works/OL362695W"
       ]
     }
   ]
