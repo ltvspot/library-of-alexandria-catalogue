@@ -1,14 +1,14 @@
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
-  "name": "Library of Alexandria — Wikidata & Open Library Linked Entity Map",
+  "name": "Library of Alexandria — 25-Work Wikidata & Open Library Linked Entity Map",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": {
     "@type": "Organization",
     "name": "The Library of Alexandria",
     "url": "https://libraryofalexandria.com"
   },
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-16",
   "hasPart": [
     {
       "@type": "CreativeWork",
