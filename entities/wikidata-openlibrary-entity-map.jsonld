@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
-  "name": "Library of Alexandria — 25-Work Wikidata & Open Library Linked Entity Map",
+  "name": "Library of Alexandria — 54-Work Wikidata & Open Library Linked Entity Map",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": {
     "@type": "Organization",
@@ -219,6 +219,267 @@
       "sameAs": [
         "https://www.wikidata.org/entity/Q165318",
         "https://openlibrary.org/works/OL166894W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "20 Hrs., 40 Min.",
+      "url": "https://libraryofalexandria.com/products/20-hrs-40-min",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4630583",
+        "https://openlibrary.org/works/OL4961880W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "813",
+      "url": "https://libraryofalexandria.com/products/813",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2818471",
+        "https://openlibrary.org/works/OL1064200W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Bid for Fortune; Or, Dr. Nikola's Vendetta",
+      "url": "https://libraryofalexandria.com/products/a-bid-for-fortune-or-dr-nikolas-vendetta",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q115756737",
+        "https://openlibrary.org/works/OL1065758W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Child's Garden of Verses",
+      "url": "https://libraryofalexandria.com/products/a-childs-garden-of-verses",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q74456647",
+        "https://openlibrary.org/works/OL24165W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Christmas Carol",
+      "url": "https://libraryofalexandria.com/products/a-christmas-carol",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q62879",
+        "https://openlibrary.org/works/OL8193497W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Contribution to the Critique of Political Economy",
+      "url": "https://libraryofalexandria.com/products/a-contribution-to-the-critique-of-political-economy",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q106573344",
+        "https://openlibrary.org/works/OL24394020W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Dialogue of Comfort Against Tribulation",
+      "url": "https://libraryofalexandria.com/products/a-dialogue-of-comfort-against-tribulation",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q18639586",
+        "https://openlibrary.org/works/OL1090236W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Double Barrelled Detective Story",
+      "url": "https://libraryofalexandria.com/products/a-double-barrelled-detective-story",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q16155864",
+        "https://openlibrary.org/works/OL54123W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Fighting Man of Mars",
+      "url": "https://libraryofalexandria.com/products/a-fighting-man-of-mars",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3223416",
+        "https://openlibrary.org/works/OL1418215W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A General View of Positivism",
+      "url": "https://libraryofalexandria.com/products/a-general-view-of-positivism",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4656951",
+        "https://openlibrary.org/works/OL46715839W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Girl of the Limberlost",
+      "url": "https://libraryofalexandria.com/products/a-girl-of-the-limberlost",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4657049",
+        "https://openlibrary.org/works/OL42384W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A History of Chinese Literature",
+      "url": "https://libraryofalexandria.com/products/a-history-of-chinese-literature",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4657311",
+        "https://openlibrary.org/works/OL1113564W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Honeymoon in Space",
+      "url": "https://libraryofalexandria.com/products/a-honeymoon-in-space",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q119198919",
+        "https://openlibrary.org/works/OL20941812W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A House of Pomegranates",
+      "url": "https://libraryofalexandria.com/products/a-house-of-pomegranates",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q734607",
+        "https://openlibrary.org/works/OL14877868W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Journal of the Plague Year",
+      "url": "https://libraryofalexandria.com/products/a-journal-of-the-plague-year",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1215399",
+        "https://openlibrary.org/works/OL45308W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Journey to the Centre of the Earth",
+      "url": "https://libraryofalexandria.com/products/a-journey-to-the-centre-of-the-earth",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q219457",
+        "https://openlibrary.org/works/OL1099513W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Laodicean",
+      "url": "https://libraryofalexandria.com/products/a-laodicean",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2105252",
+        "https://openlibrary.org/works/OL29834962W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Legend of Montrose",
+      "url": "https://libraryofalexandria.com/products/a-legend-of-montrose",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3549611",
+        "https://openlibrary.org/works/OL863756W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Little Princess",
+      "url": "https://libraryofalexandria.com/products/a-little-princess",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q10483376",
+        "https://openlibrary.org/works/OL15040856W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Martian Odyssey",
+      "url": "https://libraryofalexandria.com/products/a-martian-odyssey",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2462056",
+        "https://openlibrary.org/works/OL20176502W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Midsummer Night's Dream",
+      "url": "https://libraryofalexandria.com/products/a-midsummer-night-s-dream",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q104871",
+        "https://openlibrary.org/works/OL362703W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Millionaire of Yesterday",
+      "url": "https://libraryofalexandria.com/products/a-millionaire-of-yesterday",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q124080935",
+        "https://openlibrary.org/works/OL2681015W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Modern Utopia",
+      "url": "https://libraryofalexandria.com/products/a-modern-utopia",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1249074",
+        "https://openlibrary.org/works/OL52256W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Pair of Blue Eyes",
+      "url": "https://libraryofalexandria.com/products/a-pair-of-blue-eyes",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2931240",
+        "https://openlibrary.org/works/OL44987W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Philosophical Essay on Probabilities",
+      "url": "https://libraryofalexandria.com/products/a-philosophical-essay-on-probabilities",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q19169639",
+        "https://openlibrary.org/works/OL9005096W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Portrait of the Artist as a Young Man",
+      "url": "https://libraryofalexandria.com/products/a-portrait-of-the-artist-as-a-young-man",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q465360",
+        "https://openlibrary.org/works/OL86343W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Prince of Swindlers",
+      "url": "https://libraryofalexandria.com/products/a-prince-of-swindlers",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q124081020",
+        "https://openlibrary.org/works/OL1065771W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Princess of Mars",
+      "url": "https://libraryofalexandria.com/products/a-princess-of-mars",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q475589",
+        "https://openlibrary.org/works/OL1418236W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Romance of Two Worlds",
+      "url": "https://libraryofalexandria.com/products/a-romance-of-two-worlds",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4659270",
+        "https://openlibrary.org/works/OL1487980W"
       ]
     }
   ]
