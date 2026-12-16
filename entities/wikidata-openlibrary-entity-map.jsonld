@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
-  "name": "Library of Alexandria — 54-Work Wikidata & Open Library Linked Entity Map",
+  "name": "Library of Alexandria — 245-Work Wikidata & Open Library Linked Entity Map",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": {
     "@type": "Organization",
@@ -480,6 +480,1725 @@
       "sameAs": [
         "https://www.wikidata.org/entity/Q4659270",
         "https://openlibrary.org/works/OL1487980W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Set of Six",
+      "url": "https://libraryofalexandria.com/products/a-set-of-six",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3485648",
+        "https://openlibrary.org/works/OL39075W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Short History of the World",
+      "url": "https://libraryofalexandria.com/products/a-short-history-of-the-world",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4659481",
+        "https://openlibrary.org/works/OL52254W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Son of the Sun",
+      "url": "https://libraryofalexandria.com/products/a-son-of-the-sun",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4552364",
+        "https://openlibrary.org/works/OL74483W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Woman of No Importance",
+      "url": "https://libraryofalexandria.com/products/a-woman-of-no-importance",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q203585",
+        "https://openlibrary.org/works/OL14877870W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Academica",
+      "url": "https://libraryofalexandria.com/products/academica",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3603895",
+        "https://openlibrary.org/works/OL67535W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Adam Bede",
+      "url": "https://libraryofalexandria.com/products/adam-bede",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2611046",
+        "https://openlibrary.org/works/OL20935W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Aesop's Fables; A New Translation",
+      "url": "https://libraryofalexandria.com/products/aesops-fables-a-new-translation",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q865902",
+        "https://openlibrary.org/works/OL18234319W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Agnes Grey",
+      "url": "https://libraryofalexandria.com/products/agnes-grey",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q517172",
+        "https://openlibrary.org/works/OL2462439W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Alice's Adventures in Wonderland",
+      "url": "https://libraryofalexandria.com/products/alice-s-adventures-in-wonderland",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q92640",
+        "https://openlibrary.org/works/OL138052W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Almayer's Folly",
+      "url": "https://libraryofalexandria.com/products/almayers-folly",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2404359",
+        "https://openlibrary.org/works/OL38630W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "American Fairy Tales",
+      "url": "https://libraryofalexandria.com/products/american-fairy-tales",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4743720",
+        "https://openlibrary.org/works/OL262341W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "An Enemy of the People",
+      "url": "https://libraryofalexandria.com/products/an-enemy-of-the-people",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1305319",
+        "https://openlibrary.org/works/OL15111351W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "An Ideal Husband",
+      "url": "https://libraryofalexandria.com/products/an-ideal-husband",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1143075",
+        "https://openlibrary.org/works/OL14877875W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "An Old Man's Love",
+      "url": "https://libraryofalexandria.com/products/an-old-mans-love",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q130592111",
+        "https://openlibrary.org/works/OL109846W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "An Old-Fashioned Girl",
+      "url": "https://libraryofalexandria.com/products/an-old-fashioned-girl",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1448469",
+        "https://openlibrary.org/works/OL29970W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "An Outcast of the Islands",
+      "url": "https://libraryofalexandria.com/products/an-outcast-of-the-islands",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1090444",
+        "https://openlibrary.org/works/OL38634W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Ann Veronica: A Modern Love Story",
+      "url": "https://libraryofalexandria.com/products/ann-veronica-a-modern-love-story",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1247736",
+        "https://openlibrary.org/works/OL52258W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Anne of Avonlea",
+      "url": "https://libraryofalexandria.com/products/anne-of-avonlea",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1331757",
+        "https://openlibrary.org/works/OL272228W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Anne of Green Gables",
+      "url": "https://libraryofalexandria.com/products/anne-of-green-gables",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q565911",
+        "https://openlibrary.org/works/OL77792W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Anne of the Island",
+      "url": "https://libraryofalexandria.com/products/anne-of-the-island",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1352419",
+        "https://openlibrary.org/works/OL77748W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Apology",
+      "url": "https://libraryofalexandria.com/products/apology",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q273668",
+        "https://openlibrary.org/works/OL51948W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Around the World in Eighty Days",
+      "url": "https://libraryofalexandria.com/products/around-the-world-in-eighty-days",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1219561",
+        "https://openlibrary.org/works/OL1100007W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Arsène Lupin",
+      "url": "https://libraryofalexandria.com/products/arsene-lupin",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q47461256",
+        "https://openlibrary.org/works/OL1064277W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "As You Like It",
+      "url": "https://libraryofalexandria.com/products/as-you-like-it",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q237572",
+        "https://openlibrary.org/works/OL362698W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "As a Man Thinketh",
+      "url": "https://libraryofalexandria.com/products/as-a-man-thinketh",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4803053",
+        "https://openlibrary.org/works/OL1066848W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "At the Earth's Core",
+      "url": "https://libraryofalexandria.com/products/at-the-earths-core",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2870358",
+        "https://openlibrary.org/works/OL1418234W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "At the Mountains of Madness",
+      "url": "https://libraryofalexandria.com/products/at-the-mountains-of-madness",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q786586",
+        "https://openlibrary.org/works/OL15330907W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "At the Sign of the Cat and Racket",
+      "url": "https://libraryofalexandria.com/products/at-the-sign-of-the-cat-and-racket",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q377466",
+        "https://openlibrary.org/works/OL85222W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Aunt Rachel",
+      "url": "https://libraryofalexandria.com/products/aunt-rachel",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q124081677",
+        "https://openlibrary.org/works/OL1491209W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Autobiography",
+      "url": "https://libraryofalexandria.com/products/autobiography",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q19053628",
+        "https://openlibrary.org/works/OL1068072W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Barchester Towers",
+      "url": "https://libraryofalexandria.com/products/barchester-towers",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4859885",
+        "https://openlibrary.org/works/OL109724W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Barnaby Rudge: A Tale of the Riots of 'Eighty",
+      "url": "https://libraryofalexandria.com/products/barnaby-rudge-a-tale-of-the-riots-of-eighty",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2362527",
+        "https://openlibrary.org/works/OL8300174W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Barry Lyndon",
+      "url": "https://libraryofalexandria.com/products/barry-lyndon",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2124771",
+        "https://openlibrary.org/works/OL16307W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Bartleby, the Scrivener: A Story of Wall-Street",
+      "url": "https://libraryofalexandria.com/products/bartleby-the-scrivener-a-story-of-wall-street",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q780407",
+        "https://openlibrary.org/works/OL102732W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Before Adam",
+      "url": "https://libraryofalexandria.com/products/before-adam",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2873306",
+        "https://openlibrary.org/works/OL40850513W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Behind a Mask; Or, a Woman's Power",
+      "url": "https://libraryofalexandria.com/products/behind-a-mask-or-a-womans-power",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2893891",
+        "https://openlibrary.org/works/OL30010W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Beyond Good and Evil",
+      "url": "https://libraryofalexandria.com/products/beyond-good-and-evil",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q579794",
+        "https://openlibrary.org/works/OL98174W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Beyond the City",
+      "url": "https://libraryofalexandria.com/products/beyond-the-city",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4900097",
+        "https://openlibrary.org/works/OL262579W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Billy Budd: and Other Prose Pieces",
+      "url": "https://libraryofalexandria.com/products/billy-budd-and-other-prose-pieces",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q863037",
+        "https://openlibrary.org/works/OL102746W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Bleak House",
+      "url": "https://libraryofalexandria.com/products/bleak-house",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q883305",
+        "https://openlibrary.org/works/OL14868510W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Botchan",
+      "url": "https://libraryofalexandria.com/products/botchan",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1190533",
+        "https://openlibrary.org/works/OL1174969W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Boyhood",
+      "url": "https://libraryofalexandria.com/products/boyhood",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q965704",
+        "https://openlibrary.org/works/OL267182W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Buddenbrooks",
+      "url": "https://libraryofalexandria.com/products/buddenbrooks",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q326909",
+        "https://openlibrary.org/works/OL14867081W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Burning Daylight",
+      "url": "https://libraryofalexandria.com/products/burning-daylight",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4127106",
+        "https://openlibrary.org/works/OL144821W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Candide",
+      "url": "https://libraryofalexandria.com/products/candide",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q44703489",
+        "https://openlibrary.org/works/OL100672W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Captains Courageous: A Story of the Grand Banks",
+      "url": "https://libraryofalexandria.com/products/captains-courageous-a-story-of-the-grand-banks",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1035138",
+        "https://openlibrary.org/works/OL19842W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Caspar Hauser",
+      "url": "https://libraryofalexandria.com/products/caspar-hauser",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q42187701",
+        "https://openlibrary.org/works/OL1168769W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Catriona",
+      "url": "https://libraryofalexandria.com/products/catriona",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2277829",
+        "https://openlibrary.org/works/OL24070W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Chapters from My Autobiography",
+      "url": "https://libraryofalexandria.com/products/chapters-from-my-autobiography",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q65090000",
+        "https://openlibrary.org/works/OL14910654W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Charmides",
+      "url": "https://libraryofalexandria.com/products/charmides",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q781206",
+        "https://openlibrary.org/works/OL51919W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Christian Science",
+      "url": "https://libraryofalexandria.com/products/christian-science",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5110120",
+        "https://openlibrary.org/works/OL54149W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Christina Alberta's Father",
+      "url": "https://libraryofalexandria.com/products/christina-albertas-father",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q12081234",
+        "https://openlibrary.org/works/OL52223W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Chronicles of Avonlea",
+      "url": "https://libraryofalexandria.com/products/chronicles-of-avonlea",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5114055",
+        "https://openlibrary.org/works/OL77788W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Colonel Chabert",
+      "url": "https://libraryofalexandria.com/products/colonel-chabert",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1932742",
+        "https://openlibrary.org/works/OL31388437W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Confidence",
+      "url": "https://libraryofalexandria.com/products/confidence",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2992478",
+        "https://openlibrary.org/works/OL276325W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Considerations on Representative Government",
+      "url": "https://libraryofalexandria.com/products/considerations-on-representative-government",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5163201",
+        "https://openlibrary.org/works/OL1068084W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Cousin Pons",
+      "url": "https://libraryofalexandria.com/products/cousin-pons",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2699195",
+        "https://openlibrary.org/works/OL31864793W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Crito",
+      "url": "https://libraryofalexandria.com/products/crito",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q267634",
+        "https://openlibrary.org/works/OL51934W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Daisy Miller: A Study",
+      "url": "https://libraryofalexandria.com/products/daisy-miller-a-study",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q574887",
+        "https://openlibrary.org/works/OL276328W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Danger! and Other Stories",
+      "url": "https://libraryofalexandria.com/products/danger-and-other-stories",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5215976",
+        "https://openlibrary.org/works/OL262542W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Daniel Deronda",
+      "url": "https://libraryofalexandria.com/products/daniel-deronda",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q552238",
+        "https://openlibrary.org/works/OL20933W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "David Copperfield",
+      "url": "https://libraryofalexandria.com/products/david-copperfield",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q189811",
+        "https://openlibrary.org/works/OL10322056W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "De Profundis",
+      "url": "https://libraryofalexandria.com/products/de-profundis",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1249459",
+        "https://openlibrary.org/works/OL30259580W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Dead Souls",
+      "url": "https://libraryofalexandria.com/products/dead-souls",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q647379",
+        "https://openlibrary.org/works/OL39557306W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Death in Venice",
+      "url": "https://libraryofalexandria.com/products/death-in-venice",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q828296",
+        "https://openlibrary.org/works/OL16246083W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Desperate Remedies",
+      "url": "https://libraryofalexandria.com/products/desperate-remedies",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2846293",
+        "https://openlibrary.org/works/OL44988W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Discourse on the Method",
+      "url": "https://libraryofalexandria.com/products/discourse-on-the-method",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q731224",
+        "https://openlibrary.org/works/OL24261131W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Doctor Pascal",
+      "url": "https://libraryofalexandria.com/products/doctor-pascal",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q663632",
+        "https://openlibrary.org/works/OL118966W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Doctor Thorne",
+      "url": "https://libraryofalexandria.com/products/doctor-thorne",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5287401",
+        "https://openlibrary.org/works/OL109881W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Dombey and Son",
+      "url": "https://libraryofalexandria.com/products/dombey-and-son",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q963659",
+        "https://openlibrary.org/works/OL14868861W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Don Quixote",
+      "url": "https://libraryofalexandria.com/products/don-quixote",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q480",
+        "https://openlibrary.org/works/OL503666W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Dorothy and the Wizard in Oz",
+      "url": "https://libraryofalexandria.com/products/dorothy-and-the-wizard-in-oz",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q473588",
+        "https://openlibrary.org/works/OL18412W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Dracula",
+      "url": "https://libraryofalexandria.com/products/dracula",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3266236",
+        "https://openlibrary.org/works/OL85892W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Dracula’s Guest",
+      "url": "https://libraryofalexandria.com/products/draculas-guest",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q20726020",
+        "https://openlibrary.org/works/OL85889W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Dubliners",
+      "url": "https://libraryofalexandria.com/products/dubliners",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q459592",
+        "https://openlibrary.org/works/OL86329W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Eight Cousins",
+      "url": "https://libraryofalexandria.com/products/eight-cousins",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3281243",
+        "https://openlibrary.org/works/OL17846238W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Elective Affinities",
+      "url": "https://libraryofalexandria.com/products/elective-affinities",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q951198",
+        "https://openlibrary.org/works/OL14922409W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Emily of New Moon",
+      "url": "https://libraryofalexandria.com/products/emily-of-new-moon",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q73706",
+        "https://openlibrary.org/works/OL77781W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Erotica Romana",
+      "url": "https://libraryofalexandria.com/products/erotica-romana",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q574133",
+        "https://openlibrary.org/works/OL30498733W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Ethan Frome",
+      "url": "https://libraryofalexandria.com/products/ethan-frome",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5402934",
+        "https://openlibrary.org/works/OL98501W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Eugénie Grandet",
+      "url": "https://libraryofalexandria.com/products/eugenie-grandet",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1373644",
+        "https://openlibrary.org/works/OL85243W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Euthyphro",
+      "url": "https://libraryofalexandria.com/products/euthyphro",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5414544",
+        "https://openlibrary.org/works/OL51780W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Extract from Captain Stormfield’s Visit to Heaven",
+      "url": "https://libraryofalexandria.com/products/extract-from-captain-stormfields-visit-to-heaven",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1152137",
+        "https://openlibrary.org/works/OL54114W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Facing the Flag",
+      "url": "https://libraryofalexandria.com/products/facing-the-flag",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q221765",
+        "https://openlibrary.org/works/OL1099975W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Far from the Madding Crowd",
+      "url": "https://libraryofalexandria.com/products/far-from-the-madding-crowd",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5642996",
+        "https://openlibrary.org/works/OL17737213W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Fathers and Sons",
+      "url": "https://libraryofalexandria.com/products/fathers-and-sons",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q29424",
+        "https://openlibrary.org/works/OL43370W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Felix Holt, the Radical",
+      "url": "https://libraryofalexandria.com/products/felix-holt-the-radical",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5442230",
+        "https://openlibrary.org/works/OL20932W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Five Weeks in a Balloon",
+      "url": "https://libraryofalexandria.com/products/five-weeks-in-a-balloon",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q622634",
+        "https://openlibrary.org/works/OL20940863W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Flappers and Philosophers",
+      "url": "https://libraryofalexandria.com/products/flappers-and-philosophers",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3850705",
+        "https://openlibrary.org/works/OL468404W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Flower Fables",
+      "url": "https://libraryofalexandria.com/products/flower-fables",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5462158",
+        "https://openlibrary.org/works/OL30056W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Frankenstein",
+      "url": "https://libraryofalexandria.com/products/frankenstein-or-the-modern-prometheus",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q150827",
+        "https://openlibrary.org/works/OL450125W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "From the Earth to the Moon; and, Round the Moon",
+      "url": "https://libraryofalexandria.com/products/from-the-earth-to-the-moon-and-round-the-moon",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q53592",
+        "https://openlibrary.org/works/OL29426591W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Further Chronicles of Avonlea",
+      "url": "https://libraryofalexandria.com/products/further-chronicles-of-avonlea",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5509748",
+        "https://openlibrary.org/works/OL77779W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Germinal",
+      "url": "https://libraryofalexandria.com/products/germinal",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q137869",
+        "https://openlibrary.org/works/OL118986W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Ghost Stories of an Antiquary",
+      "url": "https://libraryofalexandria.com/products/ghost-stories-of-an-antiquary",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1226144",
+        "https://openlibrary.org/works/OL253728W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Ghosts",
+      "url": "https://libraryofalexandria.com/products/ghosts",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1434818",
+        "https://openlibrary.org/works/OL27287755W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Gitanjali",
+      "url": "https://libraryofalexandria.com/products/gitanjali",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2358930",
+        "https://openlibrary.org/works/OL308575W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Glinda of Oz",
+      "url": "https://libraryofalexandria.com/products/glinda-of-oz",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5569658",
+        "https://openlibrary.org/works/OL262391W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Gobseck",
+      "url": "https://libraryofalexandria.com/products/gobseck",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q776551",
+        "https://openlibrary.org/works/OL85166W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Godfrey Morgan",
+      "url": "https://libraryofalexandria.com/products/godfrey-morgan",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1216126",
+        "https://openlibrary.org/works/OL1099491W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Gorgias",
+      "url": "https://libraryofalexandria.com/products/gorgias",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q264241",
+        "https://openlibrary.org/works/OL51785W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Great Expectations",
+      "url": "https://libraryofalexandria.com/products/great-expectations",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q219552",
+        "https://openlibrary.org/works/OL8721462W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Grimms' Fairy Tales",
+      "url": "https://libraryofalexandria.com/products/grimms-fairy-tales",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q163027",
+        "https://openlibrary.org/works/OL45361W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hamlet, Prince of Denmark",
+      "url": "https://libraryofalexandria.com/products/hamlet-prince-of-denmark",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q41567",
+        "https://openlibrary.org/works/OL9170454W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hard Times",
+      "url": "https://libraryofalexandria.com/products/hard-times",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1340493",
+        "https://openlibrary.org/works/OL8193387W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Heart of Darkness",
+      "url": "https://libraryofalexandria.com/products/heart-of-darkness",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q129778",
+        "https://openlibrary.org/works/OL16992717W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hearts of Three",
+      "url": "https://libraryofalexandria.com/products/hearts-of-three",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4417229",
+        "https://openlibrary.org/works/OL74480W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Heretics",
+      "url": "https://libraryofalexandria.com/products/heretics",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q5738287",
+        "https://openlibrary.org/works/OL76482W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hermann and Dorothea",
+      "url": "https://libraryofalexandria.com/products/hermann-and-dorothea",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1035603",
+        "https://openlibrary.org/works/OL29722797W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "His Grace of Osmonde",
+      "url": "https://libraryofalexandria.com/products/his-grace-of-osmonde",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q124083677",
+        "https://openlibrary.org/works/OL25646704W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "His Last Bow",
+      "url": "https://libraryofalexandria.com/products/his-last-bow",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2573817",
+        "https://openlibrary.org/works/OL262452W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "In Direst Peril",
+      "url": "https://libraryofalexandria.com/products/in-direst-peril",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q124083827",
+        "https://openlibrary.org/works/OL1491247W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "In Search of the Castaways",
+      "url": "https://libraryofalexandria.com/products/in-search-of-the-castaways",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1213902",
+        "https://openlibrary.org/works/OL1100001W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "In the Days of the Comet",
+      "url": "https://libraryofalexandria.com/products/in-the-days-of-the-comet",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2637002",
+        "https://openlibrary.org/works/OL52252W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Intentions",
+      "url": "https://libraryofalexandria.com/products/intentions",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3799362",
+        "https://openlibrary.org/works/OL14877869W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Iphigenia in Tauris",
+      "url": "https://libraryofalexandria.com/products/iphigenia-in-tauris",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q475063",
+        "https://openlibrary.org/works/OL31920642W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Irish Fairy Tales",
+      "url": "https://libraryofalexandria.com/products/irish-fairy-tales",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q6070722",
+        "https://openlibrary.org/works/OL7016931W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Israel Potter",
+      "url": "https://libraryofalexandria.com/products/israel-potter",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q6087143",
+        "https://openlibrary.org/works/OL102743W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Italian Hours",
+      "url": "https://libraryofalexandria.com/products/italian-hours",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3885500",
+        "https://openlibrary.org/works/OL276472W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jack and Jill",
+      "url": "https://libraryofalexandria.com/products/jack-and-jill",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q6115945",
+        "https://openlibrary.org/works/OL30033W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jacob's Room",
+      "url": "https://libraryofalexandria.com/products/jacobs-room",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1677745",
+        "https://openlibrary.org/works/OL39329W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jane Eyre: An Autobiography",
+      "url": "https://libraryofalexandria.com/products/jane-eyre-an-autobiography",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q182961",
+        "https://openlibrary.org/works/OL1095427W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jane Seton; Or, the King's Advocate",
+      "url": "https://libraryofalexandria.com/products/jane-seton-or-the-kings-advocate",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q124084020",
+        "https://openlibrary.org/works/OL35872299W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jo's Boys",
+      "url": "https://libraryofalexandria.com/products/jos-boys",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1436824",
+        "https://openlibrary.org/works/OL26668762W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "John Barleycorn",
+      "url": "https://libraryofalexandria.com/products/john-barleycorn",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3180997",
+        "https://openlibrary.org/works/OL144798W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jude the Obscure",
+      "url": "https://libraryofalexandria.com/products/jude-the-obscure",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1248773",
+        "https://openlibrary.org/works/OL44986W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Julius Caesar",
+      "url": "https://libraryofalexandria.com/products/julius-caesar",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q215750",
+        "https://openlibrary.org/works/OL362702W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Jungle Tales of Tarzan",
+      "url": "https://libraryofalexandria.com/products/jungle-tales-of-tarzan",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q6312905",
+        "https://openlibrary.org/works/OL1417959W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Just So Stories",
+      "url": "https://libraryofalexandria.com/products/just-so-stories",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1247723",
+        "https://openlibrary.org/works/OL19899W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Kidnapped",
+      "url": "https://libraryofalexandria.com/products/kidnapped",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2349094",
+        "https://openlibrary.org/works/OL24166W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Kilmeny of the Orchard",
+      "url": "https://libraryofalexandria.com/products/kilmeny-of-the-orchard",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q6408015",
+        "https://openlibrary.org/works/OL77785W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Kipps: The Story of a Simple Soul",
+      "url": "https://libraryofalexandria.com/products/kipps-the-story-of-a-simple-soul",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1249082",
+        "https://openlibrary.org/works/OL52261W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Laches",
+      "url": "https://libraryofalexandria.com/products/laches",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1243625",
+        "https://openlibrary.org/works/OL51790W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Lady Susan",
+      "url": "https://libraryofalexandria.com/products/lady-susan",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q581180",
+        "https://openlibrary.org/works/OL66614W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Lady Windermere's Fan",
+      "url": "https://libraryofalexandria.com/products/lady-windermere-s-fan",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1469224",
+        "https://openlibrary.org/works/OL41609640W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Legends of the Black Watch; Or, Forty-Second Highlanders",
+      "url": "https://libraryofalexandria.com/products/legends-of-the-black-watch-or-forty-second-highlanders",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q124084388",
+        "https://openlibrary.org/works/OL36234965W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Les Misérables",
+      "url": "https://libraryofalexandria.com/products/les-miserables",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q180736",
+        "https://openlibrary.org/works/OL1063588W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Letters on England",
+      "url": "https://libraryofalexandria.com/products/letters-on-england",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q138662549",
+        "https://openlibrary.org/works/OL29822925W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Life on the Mississippi",
+      "url": "https://libraryofalexandria.com/products/life-on-the-mississippi",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1131648",
+        "https://openlibrary.org/works/OL53959W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Little Dorrit",
+      "url": "https://libraryofalexandria.com/products/little-dorrit",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q565638",
+        "https://openlibrary.org/works/OL14869215W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Little Lord Fauntleroy",
+      "url": "https://libraryofalexandria.com/products/little-lord-fauntleroy",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q387480",
+        "https://openlibrary.org/works/OL69665W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Little Men: Life at Plumfield With Jo's Boys",
+      "url": "https://libraryofalexandria.com/products/little-men-life-at-plumfield-with-jos-boys",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3902626",
+        "https://openlibrary.org/works/OL5712882W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Little Wizard Stories of Oz",
+      "url": "https://libraryofalexandria.com/products/little-wizard-stories-of-oz",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q6652545",
+        "https://openlibrary.org/works/OL18394W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Little Women; Or, Meg, Jo, Beth, and Amy",
+      "url": "https://libraryofalexandria.com/products/little-women-or-meg-jo-beth-and-amy",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q523076",
+        "https://openlibrary.org/works/OL29983W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Lord Jim",
+      "url": "https://libraryofalexandria.com/products/lord-jim",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q19146761",
+        "https://openlibrary.org/works/OL38684W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Lost Face",
+      "url": "https://libraryofalexandria.com/products/lost-face",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q55754228",
+        "https://openlibrary.org/works/OL74488W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Lost on Venus",
+      "url": "https://libraryofalexandria.com/products/lost-on-venus",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q6684488",
+        "https://openlibrary.org/works/OL24208479W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Louis Lambert",
+      "url": "https://libraryofalexandria.com/products/louis-lambert",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3048987",
+        "https://openlibrary.org/works/OL85213W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Louisa May Alcott: Her Life, Letters, and Journals",
+      "url": "https://libraryofalexandria.com/products/louisa-may-alcott-her-life-letters-and-journals",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q126509649",
+        "https://openlibrary.org/works/OL29984W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Lourdes",
+      "url": "https://libraryofalexandria.com/products/lourdes",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q11762857",
+        "https://openlibrary.org/works/OL118978W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Love and Freindship",
+      "url": "https://libraryofalexandria.com/products/love-and-freindship",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2104534",
+        "https://openlibrary.org/works/OL66525W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Love and Liberty",
+      "url": "https://libraryofalexandria.com/products/love-and-liberty",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4123893",
+        "https://openlibrary.org/works/OL35376091W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Lysis",
+      "url": "https://libraryofalexandria.com/products/lysis",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q924977",
+        "https://openlibrary.org/works/OL380107W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Macbeth",
+      "url": "https://libraryofalexandria.com/products/macbeth",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q130283",
+        "https://openlibrary.org/works/OL258902W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Madame Bovary",
+      "url": "https://libraryofalexandria.com/products/madame-bovary",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q193417",
+        "https://openlibrary.org/works/OL893959W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Manalive",
+      "url": "https://libraryofalexandria.com/products/manalive",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3828527",
+        "https://openlibrary.org/works/OL76475W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Mankind in the Making",
+      "url": "https://libraryofalexandria.com/products/mankind-in-the-making",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q16386886",
+        "https://openlibrary.org/works/OL52242W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Mansfield Park",
+      "url": "https://libraryofalexandria.com/products/mansfield-park",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q469690",
+        "https://openlibrary.org/works/OL66531W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Martin Chuzzlewit",
+      "url": "https://libraryofalexandria.com/products/martin-chuzzlewit",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1903609",
+        "https://openlibrary.org/works/OL14869242W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Martin Eden",
+      "url": "https://libraryofalexandria.com/products/martin-eden",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1317839",
+        "https://openlibrary.org/works/OL144822W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Master Humphrey's Clock",
+      "url": "https://libraryofalexandria.com/products/master-humphreys-clock",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3203858",
+        "https://openlibrary.org/works/OL14869255W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Master and Man",
+      "url": "https://libraryofalexandria.com/products/master-and-man",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1302957",
+        "https://openlibrary.org/works/OL15236124W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Mathilda",
+      "url": "https://libraryofalexandria.com/products/mathilda",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3851863",
+        "https://openlibrary.org/works/OL450120W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Meditations",
+      "url": "https://libraryofalexandria.com/products/meditations",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1152283",
+        "https://openlibrary.org/works/OL1317211W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Menexenus",
+      "url": "https://libraryofalexandria.com/products/menexenus",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1474843",
+        "https://openlibrary.org/works/OL51900W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Michael Strogoff: The Courier of the Czar",
+      "url": "https://libraryofalexandria.com/products/michael-strogoff-the-courier-of-the-czar",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1121567",
+        "https://openlibrary.org/works/OL35120170W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Michael, Brother of Jerry",
+      "url": "https://libraryofalexandria.com/products/michael-brother-of-jerry",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3307965",
+        "https://openlibrary.org/works/OL144799W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Micromegas",
+      "url": "https://libraryofalexandria.com/products/micromegas",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1785978",
+        "https://openlibrary.org/works/OL24160554W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Middlemarch",
+      "url": "https://libraryofalexandria.com/products/middlemarch",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q313129",
+        "https://openlibrary.org/works/OL20867W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Moby-Dick",
+      "url": "https://libraryofalexandria.com/products/moby-dick-or-the-whale",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q174596",
+        "https://openlibrary.org/works/OL21501229W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Modeste Mignon",
+      "url": "https://libraryofalexandria.com/products/modeste-mignon",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q2719097",
+        "https://openlibrary.org/works/OL19838571W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Mosses from an Old Manse",
+      "url": "https://libraryofalexandria.com/products/mosses-from-an-old-manse",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q6916648",
+        "https://openlibrary.org/works/OL455350W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Mr. Britling Sees It Through",
+      "url": "https://libraryofalexandria.com/products/mr-britling-sees-it-through",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q12062136",
+        "https://openlibrary.org/works/OL52230W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Mrs. Dalloway",
+      "url": "https://libraryofalexandria.com/products/mrs-dalloway",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q752584",
+        "https://openlibrary.org/works/OL39349W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Much Ado About Nothing",
+      "url": "https://libraryofalexandria.com/products/much-ado-about-nothing",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q130851",
+        "https://openlibrary.org/works/OL362691W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Nationalism",
+      "url": "https://libraryofalexandria.com/products/nationalism",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q84629191",
+        "https://openlibrary.org/works/OL308663W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "New Arabian Nights",
+      "url": "https://libraryofalexandria.com/products/new-arabian-nights",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3234271",
+        "https://openlibrary.org/works/OL24158W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Nicholas Nickleby",
+      "url": "https://libraryofalexandria.com/products/nicholas-nickleby",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q847642",
+        "https://openlibrary.org/works/OL13114895W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Night Pieces",
+      "url": "https://libraryofalexandria.com/products/night-pieces",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q15836200",
+        "https://openlibrary.org/works/OL969763W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Ninety-Three",
+      "url": "https://libraryofalexandria.com/products/ninety-three",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q199940",
+        "https://openlibrary.org/works/OL16907836W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Nostromo: A Tale of the Seaboard",
+      "url": "https://libraryofalexandria.com/products/nostromo-a-tale-of-the-seaboard",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q430248",
+        "https://openlibrary.org/works/OL38700W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Young Mutineer",
+      "url": "https://libraryofalexandria.com/products/a-young-mutineer",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q124081260",
+        "https://openlibrary.org/works/OL1064167W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Aaron's Rod",
+      "url": "https://libraryofalexandria.com/products/aarons-rod",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4661765",
+        "https://openlibrary.org/works/OL81290W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Abel Sánchez",
+      "url": "https://libraryofalexandria.com/products/abel-sanchez",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3822183",
+        "https://openlibrary.org/works/OL503503W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Against Apion",
+      "url": "https://libraryofalexandria.com/products/against-apion",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q331135",
+        "https://openlibrary.org/works/OL15202834W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Allan and the Holy Flower",
+      "url": "https://libraryofalexandria.com/products/allan-and-the-holy-flower",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q4731051",
+        "https://openlibrary.org/works/OL17460W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "An Anarchist Woman",
+      "url": "https://libraryofalexandria.com/products/an-anarchist-woman",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q111472398",
+        "https://openlibrary.org/works/OL4675088W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "An Enquiry Concerning Human Understanding",
+      "url": "https://libraryofalexandria.com/products/an-enquiry-concerning-human-understanding",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q140213347",
+        "https://openlibrary.org/works/OL17111785W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "An Enquiry Concerning the Principles of Morals",
+      "url": "https://libraryofalexandria.com/products/an-enquiry-concerning-the-principles-of-morals",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q1306663",
+        "https://openlibrary.org/works/OL15873903W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "An Essay on Man; Moral Essays and Satires",
+      "url": "https://libraryofalexandria.com/products/an-essay-on-man-moral-essays-and-satires",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q3121862",
+        "https://openlibrary.org/works/OL79353W"
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "An Essay on the Principle of Population",
+      "url": "https://libraryofalexandria.com/products/an-essay-on-the-principle-of-population",
+      "sameAs": [
+        "https://www.wikidata.org/entity/Q851988",
+        "https://openlibrary.org/works/OL7999329W"
       ]
     }
   ]
